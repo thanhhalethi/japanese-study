@@ -31,13 +31,9 @@ A: 在留カード、見せてください。<br>B: すみません。よくわ�
 
 ### Audio field
 
-Pre-add the following html
+Add this html element into the html editor
 
-```html
-<audio controls src="https://www.irodori.jpf.go.jp"></audio>
-```
-
-The folder (`02`) is the lesson number with two digits. Copy the end of the file name (for example `kiku1`, `hanasu2`) from the audio page, because it changes from track to track.
+<audio controls="" src="https://www.irodori.jpf.go.jp"></audio>
 
 ### Back field
 
